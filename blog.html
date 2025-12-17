@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourly.in - Travel Blog</title>
+
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    /* Custom styles for the blog page */
+    .header {
+      position: static;
+      background-color: var(--united-nations-blue);
+    }
+    .header-top,
+    .header-bottom {
+      background: none;
+    }
+    .header-top {
+      border-bottom: 1px solid hsla(0, 0%, 100%, 0.1);
+    }
+
+    /* Blog Grid Styles */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 40px; /* Space below section text */
+    }
+
+    .blog-card {
+      background: var(--white);
+      border-radius: var(--radius-15);
+      box-shadow: 0 5px 15px hsla(0, 0%, 0%, 0.08);
+      overflow: hidden;
+      transition: var(--transition);
+      display: flex; /* Added for consistent height/layout */
+      flex-direction: column; /* Added */
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px hsla(0, 0%, 0%, 0.12);
+    }
+
+    .blog-card-banner img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .blog-card-content {
+      padding: 20px;
+      flex-grow: 1; /* Added to push button to bottom */
+      display: flex; /* Added */
+      flex-direction: column; /* Added */
+    }
+
+    .blog-card-title {
+      margin-bottom: 10px;
+    }
+    .blog-card-title a {
+        color: var(--gunmetal);
+        transition: var(--transition);
+    }
+    .blog-card-title a:hover {
+        color: var(--bright-navy-blue);
+    }
+
+    .blog-card-text {
+      color: var(--black-coral);
+      font-size: var(--fs-5);
+      line-height: 1.6;
+      margin-bottom: 15px;
+      /* Limit excerpt lines */
+      display: -webkit-box;
+
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex-grow: 1; /* Added to push button down */
+    }
+    .blog-card .btn-secondary {
+       --padding: 6px 20px; /* Smaller button */
+       border-color: var(--bright-navy-blue);
+       color: var(--bright-navy-blue);
+       align-self: flex-start; /* Align button to the left */
+       margin-top: auto; /* Push button to bottom */
+    }
+     .blog-card .btn-secondary:is(:hover, :focus) {
+       background: var(--bright-navy-blue);
+       color: var(--white);
+     }
+
+  </style>
+
+</head>
+
+<body id="top">
+
+  <header class="header" data-header>
+
+    <div class="overlay" data-overlay></div>
+
+    <div class="header-top">
+      <div class="container">
+
+        <a href="tel:+9178800XXXXX" class="helpline-box">
+          <div class="icon-box">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+          <div class="wrapper">
+            <p class="helpline-title">For Further Inquires :</p>
+            <p class="helpline-number">+9178800XXXXX</p>
+          </div>
+        </a>
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.svg" alt="Tourly logo">
+        </a>
+
+        <div class="header-btn-group">
+          <button class="search-btn" aria-label="Search">
+            <ion-icon name="search"></ion-icon>
+          </button>
+          <button class="nav-open-btn" aria-label="Open Menu" data-nav-open-btn>
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="header-bottom">
+      <div class="container">
+
+        <ul class="social-list">
+          <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-youtube"></ion-icon></a></li>
+        </ul>
+
+        <nav class="navbar" data-navbar>
+          <div class="navbar-top">
+            <a href="#" class="logo">
+              <img src="./assets/images/logo-blue.svg" alt="Tourly logo">
+            </a>
+            <button class="nav-close-btn" aria-label="Close Menu" data-nav-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+          </div>
+          <ul class="navbar-list">
+            <li><a href="./index.html" class="navbar-link" data-nav-link>home</a></li>
+            <li><a href="./aboutus.html" class="navbar-link" data-nav-link>about us</a></li>
+            <li><a href="./destination.html" class="navbar-link" data-nav-link>destination</a></li>
+            <li><a href="./packages.html" class="navbar-link" data-nav-link>packages</a></li>
+            <li><a href="./blog.html" class="navbar-link" data-nav-link>blog</a></li>
+            <li><a href="./contactus.html" class="navbar-link" data-nav-link>contact us</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-action-btns" style="display: flex; align-items: center; gap: 10px;">
+          <a href="./login.html" class="btn btn-secondary">Login</a>
+          <a href="./booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+    <article>
+
+      <section class="blog" style="padding: 50px 15px;">
+        <div class="container">
+
+          <p class="section-subtitle">Travel Stories & Tips</p>
+          <h2 class="h2 section-title">Our Travel Blog</h2>
+          <p class="section-text">
+            Get inspired for your next Indian adventure with our latest articles, guides, and travel tips.
+          </p>
+
+          <div class="blog-grid">
+
+            <div class="blog-card">
+              <figure class="blog-card-banner">
+                
+                <img src="./assets/images/2-kerala-backwaters-2025-07-18-11-47-19.png.webp" alt="Kerala Backwaters scene" loading="lazy">
+              </figure>
+              <div class="blog-card-content">
+                <h3 class="h3 blog-card-title">
+                  <a href="https://www.backpackadventures.org/kerala-backwaters/" target="_blank" rel="noopener noreferrer">Top 10 Things to Do in Kerala's Backwaters</a>
+                </h3>
+                <p class="blog-card-text">
+                  Discover the serene beauty and unique experiences awaiting you in the tranquil backwaters of Kerala. From houseboat cruises to village visits...
+                </p>
+                <a href="https://www.backpackadventures.org/kerala-backwaters/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Read More</a>
+              </div>
+            </div>
+
+            <div class="blog-card">
+              <figure class="blog-card-banner">
+
+                <img src="https://images.pexels.com/photos/1054289/pexels-photo-1054289.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Himalayan mountain landscape" loading="lazy">
+              </figure>
+              <div class="blog-card-content">
+                <h3 class="h3 blog-card-title">
+                  <a href="https://www.exodustravels.com/insights/the-beginners-guide-to-trekking-in-the-himalaya-trek" target="_blank" rel="noopener noreferrer">A Beginner's Guide to Your First Himalayan Trek</a>
+                </h3>
+                <p class="blog-card-text">
+                  Dreaming of trekking in the Himalayas? Our guide covers everything you need to know, from choosing the right trek to essential gear and preparation tips...
+                </p>
+                 <a href="https://www.exodustravels.com/insights/the-beginners-guide-to-trekking-in-the-himalaya-trek" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Read More</a>
+              </div>
+            </div>
+
+            <div class="blog-card">
+              <figure class="blog-card-banner">
+            
+                <img src="./assets/images/The_Jaswant_Thada_Blog.jpg.avif" alt="Rajasthan Palace" loading="lazy">
+              </figure>
+              <div class="blog-card-content">
+                <h3 class="h3 blog-card-title">
+                  <a href="https://chokhidhani.com/welcome-indore/culture-of-rajasthan/" target="_blank" rel="noopener noreferrer">Exploring the Vibrant Culture of Rajasthan</a>
+                </h3>
+                <p class="blog-card-text">
+                  Step into the land of kings! Explore the majestic forts, vibrant markets, rich traditions, and colourful festivals that make Rajasthan a truly unforgettable destination...
+                </p>
+                 <a href="https://chokhidhani.com/welcome-indore/culture-of-rajasthan/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Read More</a>
+              </div>
+            </div>
+
+            <div class="blog-card">
+             <figure class="blog-card-banner">
+               
+               <img src="./assets/images/798804_34c7540d82a94073990caa95365a02be~mv2.jpg" alt="Goa church" loading="lazy">
+             </figure>
+             <div class="blog-card-content">
+               <h3 class="h3 blog-card-title">
+                 <a href="https://www.sid-thewanderer.com/2015/02/goa-beyond-beaches-travel-guide-to-goa.html" target="_blank" rel="noopener noreferrer">Goa Beyond the Beaches: An Ultimate Travel Guide</a>
+               </h3>
+               <p class="blog-card-text">
+                 While famous for its beaches, Goa offers much more. Discover hidden waterfalls, spice plantations, historic churches, and vibrant local markets...
+               </p>
+                <a href="https://www.sid-thewanderer.com/2015/02/goa-beyond-beaches-travel-guide-to-goa.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Read More</a>
+             </div>
+           </div>
+
+           <div class="blog-card">
+            <figure class="blog-card-banner">
+
+              <img src="./assets/images/Wallpaper_1024x1024.jpg.webp" alt="Varanasi Ghats" loading="lazy">
+            </figure>
+            <div class="blog-card-content">
+              <h3 class="h3 blog-card-title">
+                <a href="https://kashi.gov.in/theme/spirituality" target="_blank" rel="noopener noreferrer">Spiritual Varanasi: Experiencing the Ghats</a>
+              </h3>
+              <p class="blog-card-text">
+                Varanasi, one of the oldest living cities, offers a profound spiritual experience. Learn about the significance of the Ghats and the Ganga Aarti ceremony...
+              </p>
+               <a href="https://kashi.gov.in/theme/spirituality" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Read More</a>
+            </div>
+          </div>
+
+          <div class="blog-card">
+           <figure class="blog-card-banner">
+             
+             <img src="./assets/images/110818_1318_Bestplacest2.jpg" alt="Living root bridge in Northeast India" loading="lazy">
+           </figure>
+           <div class="blog-card-content">
+             <h3 class="h3 blog-card-title">
+               <a href="https://www.tripoto.com/india/trips/10-stunningly-offbeat-places-in-north-east-india-no-one-told-you-about-5ced39fba689d" target="_blank" rel="noopener noreferrer">Hidden Gems of Northeast India You Must Visit</a>
+             </h3>
+             <p class="blog-card-text">
+               Explore the lesser-known wonders of Northeast India. From the living root bridges of Meghalaya to the monasteries of Arunachal Pradesh, adventure awaits...
+             </p>
+              <a href="https://www.tripoto.com/india/trips/10-stunningly-offbeat-places-in-north-east-india-no-one-told-you-about-5ced39fba689d" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Read More</a>
+           </div>
+         </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+
+    <div class="footer-top">
+      <div class="container">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" alt="Tourly logo">
+          </a>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="contact-title">Contact Us</h4>
+          <p class="contact-text">
+            Feel free to contact and reach us !!
+          </p>
+          <ul>
+            <li class="contact-item">
+              <ion-icon name="call-outline"></ion-icon>
+              <a href="tel:+01123456790" class="contact-link">+9178800XXXXX</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="mail-outline"></ion-icon>
+              <a href="mailto:info.tourly.com" class="contact-link">info.tourly.com</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="location-outline"></ion-icon>
+              <address>New Delhi, India</address>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-form">
+          <p class="form-text">
+            Subscribe our newsletter for more update & news !!
+          </p>
+          <form action="" class="form-wrapper">
+            <input type="email" name="email" class="input-field" placeholder="Enter Your Email" required>
+            <button type="submit" class="btn btn-secondary">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">
+          © 2025 <a href="index.html">Tourly.in</a>. All rights reserved
+        </p>
+        <ul class="footer-bottom-list">
+          <li><a href="#" class="footer-bottom-link">Privacy Policy</a></li>
+          <li><a href="#" class="footer-bottom-link">Term & Condition</a></li>
+          <li><a href="#" class="footer-bottom-link">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </footer>
+
+  <a href="#top" class="go-top" data-go-top>
+    <ion-icon name="chevron-up-outline"></ion-icon>
+  </a>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>

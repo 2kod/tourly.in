@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourly.in - Contact Us</title>
+
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  
+  <style>
+    /* Custom styles for the contact page */
+    .header {
+      position: static;
+      background-color: var(--united-nations-blue);
+    }
+    .header-top,
+    .header-bottom {
+      background: none;
+    }
+    .header-top {
+      border-bottom: 1px solid hsla(0, 0%, 100%, 0.1);
+    }
+
+    /* New 2-column layout for contact content */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 50px;
+      align-items: flex-start;
+      margin-top: 30px;
+    }
+
+    @media (min-width: 992px) {
+      .contact-grid {
+        grid-template-columns: 1.5fr 1fr;
+      }
+    }
+
+    /* Form specific styles */
+    .contact-form-wrapper h3 {
+      margin-bottom: 20px;
+    }
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 150px;
+      font: inherit;
+      width: 100%;
+    }
+    .contact-form .input-field {
+      margin-bottom: 15px;
+    }
+    .contact-form .btn {
+      width: 100%;
+    }
+    #formMessage {
+      text-align: center;
+      margin-top: 15px;
+      font-weight: var(--fw-500);
+    }
+
+    /* Contact info and map styles */
+    .contact-info-wrapper h3 {
+      margin-bottom: 20px;
+    }
+    .contact-info-list {
+      margin-bottom: 30px;
+    }
+    
+    .contact-info-list .contact-item ion-icon {
+      color: var(--bright-navy-blue);
+      font-size: 20px; /* larger icon */
+    }
+    .map-wrapper {
+      border-radius: var(--radius-15);
+      overflow: hidden;
+      box-shadow: 0 5px 15px hsla(0, 0%, 0%, 0.1);
+    }
+    .map-wrapper iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+    }
+
+  </style>
+</head>
+
+<body id="top">
+
+  <header class="header" data-header>
+
+    <div class="overlay" data-overlay></div>
+
+    <div class="header-top">
+      <div class="container">
+
+        <a href="tel:+9178800XXXXX" class="helpline-box">
+          <div class="icon-box">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+          <div class="wrapper">
+            <p class="helpline-title">For Further Inquires :</p>
+            <p class="helpline-number">+9178800XXXXX</p>
+          </div>
+        </a>
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.svg" alt="Tourly logo">
+        </a>
+
+        <div class="header-btn-group">
+          <button class="search-btn" aria-label="Search">
+            <ion-icon name="search"></ion-icon>
+          </button>
+          <button class="nav-open-btn" aria-label="Open Menu" data-nav-open-btn>
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="header-bottom">
+      <div class="container">
+
+        <ul class="social-list">
+          <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-youtube"></ion-icon></a></li>
+        </ul>
+
+        <nav class="navbar" data-navbar>
+          <div class="navbar-top">
+            <a href="#" class="logo">
+              <img src="./assets/images/logo-blue.svg" alt="Tourly logo">
+            </a>
+            <button class="nav-close-btn" aria-label="Close Menu" data-nav-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+          </div>
+          <ul class="navbar-list">
+            <li><a href="./index.html" class="navbar-link" data-nav-link>home</a></li>
+            <li><a href="./aboutus.html" class="navbar-link" data-nav-link>about us</a></li>
+            <li><a href="./destination.html" class="navbar-link" data-nav-link>destination</a></li>
+            <li><a href="./packages.html" class="navbar-link" data-nav-link>packages</a></li>
+            <li><a href="./blog.html" class="navbar-link" data-nav-link>blog</a></li>
+            <li><a href="./contactus.html" class="navbar-link" data-nav-link>contact us</a></li>
+          </ul>
+        </nav>
+        
+        <div class="header-action-btns" style="display: flex; align-items: center; gap: 10px;">
+          <a href="./login.html" class="btn btn-secondary">Login</a>
+          <a href="./booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+    <article>
+
+      <section class="contact" style="padding: 50px 15px;">
+        <div class="container">
+
+          <p class="section-subtitle">Get In Touch</p>
+          <h2 class="h2 section-title">Contact Us</h2>
+          <p class="section-text">
+            We’d love to hear from you — drop us a message anytime and we will get back to you shortly.
+          </p>
+
+          <div class="contact-grid">
+            
+            <div class="contact-form-wrapper">
+              <h3 class="h3">Send a Message</h3>
+              <form id="contactForm" class="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required class="input-field">
+                <input type="email" id="email" placeholder="Your Email" required class="input-field">
+                <textarea id="query" placeholder="Your Message" required class="input-field"></textarea>
+                <button type="submit" class="btn btn-primary">Submit Message</button>
+              </form>
+              <p id="formMessage"></p>
+            </div>
+
+            <div class="contact-info-wrapper">
+              <h3 class="h3">Contact Information</h3>
+              <ul class="contact-info-list">
+                <li class="contact-item">
+                  <ion-icon name="location-outline"></ion-icon>
+                  <address>New Delhi, India</address> </li>
+                <li class="contact-item">
+                  <ion-icon name="call-outline"></ion-icon>
+                  <a href="tel:+9178800XXXXX" class="contact-link">+91 78800 XXXXX</a> </li>
+                <li class="contact-item">
+                  <ion-icon name="mail-outline"></ion-icon>
+                  <a href="mailto:info.tourly.com" class="contact-link">info.tourly.com</a> </li>
+              </ul>
+
+              <div class="map-wrapper">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.8392319237!2d77.06889754728583!3d28.52728034232353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sDelhi!5e0!3m2!1sen!2sin!4v1668600895914!5m2!1sen!2sin" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+
+    <div class="footer-top">
+      <div class="container">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" alt="Tourly logo">
+          </a>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="contact-title">Contact Us</h4>
+          <p class="contact-text">
+            Feel free to contact and reach us !!
+          </p>
+          <ul>
+            <li class="contact-item">
+              <ion-icon name="call-outline"></ion-icon>
+              <a href="tel:+01123456790" class="contact-link">+9178800XXXXX</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="mail-outline"></ion-icon>
+              <a href="mailto:info.tourly.com" class="contact-link">info.tourly.com</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="location-outline"></ion-icon>
+              <address>New Delhi, India</address>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-form">
+          <p class="form-text">
+            Subscribe our newsletter for more update & news !!
+          </p>
+          <form action="" class="form-wrapper">
+            <input type="email" name="email" class="input-field" placeholder="Enter Your Email" required>
+            <button type="submit" class="btn btn-secondary">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">
+          © 2025 <a href="index.html">Tourly.in</a>. All rights reserved
+        </p>
+        <ul class="footer-bottom-list">
+          <li><a href="#" class="footer-bottom-link">Privacy Policy</a></li>
+          <li><a href="#" class="footer-bottom-link">Term & Condition</a></li>
+          <li><a href="#" class="footer-bottom-link">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </footer>
+
+  <a href="#top" class="go-top" data-go-top>
+    <ion-icon name="chevron-up-outline"></ion-icon>
+  </a>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  
+  <script>
+    'use strict';
+    const form = document.getElementById('contactForm');
+    const formMessage = document.getElementById('formMessage');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const query = document.getElementById('query').value.trim();
+
+      if(name === "" || email === "" || query === "") {
+        formMessage.style.color = "red";
+        formMessage.textContent = "Please fill in all fields.";
+        return;
+      }
+
+      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      if(!email.match(emailPattern)) {
+        formMessage.style.color = "red";
+        formMessage.textContent = "Please enter a valid email.";
+        return;
+      }
+
+      formMessage.style.color = "green";
+      formMessage.textContent = "Thank you! Your message has been sent.";
+
+      // Clear the message after 3 seconds
+      setTimeout(() => {
+        formMessage.textContent = "";
+      }, 3000);
+
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourly.in - About Us</title>
+
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  
+  <style>
+    /* Custom styles for the About Us page */
+    .header {
+      position: static;
+      background-color: var(--united-nations-blue);
+    }
+    .header-top,
+    .header-bottom {
+      background: none;
+    }
+    .header-top {
+      border-bottom: 1px solid hsla(0, 0%, 100%, 0.1);
+    }
+
+    /* Hero Image Section */
+    .about-hero {
+      position: relative;
+      background: url('./assets/imagesdesti/istockphoto-511119416-612x612.jpg') no-repeat center center/cover;
+      height: 400px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: var(--white);
+    }
+    .about-hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: hsla(0, 0%, 0%, 0.5);
+    }
+    .about-hero .container {
+      position: relative;
+      z-index: 1;
+    }
+    .about-hero .hero-title {
+        font-size: calc(22px + 1.8vw);
+    }
+    .about-hero .hero-text {
+        font-size: calc(16px + 0.3vw);
+        max-width: 60ch;
+        margin-inline: auto;
+        color: var(--white);
+    }
+
+    /* About Us Content Section */
+    .about-section {
+      padding-block: var(--section-padding);
+    }
+    .about-section .container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+    @media (min-width: 992px) {
+      .about-section .container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .about-image img {
+      width: 100%;
+      border-radius: var(--radius-15);
+      box-shadow: 0 10px 30px hsla(0, 0%, 0%, 0.1);
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <header class="header" data-header>
+
+    <div class="overlay" data-overlay></div>
+
+    <div class="header-top">
+      <div class="container">
+
+        <a href="tel:+9178800XXXXX" class="helpline-box">
+          <div class="icon-box">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+          <div class="wrapper">
+            <p class="helpline-title">For Further Inquires :</p>
+            <p class="helpline-number">+9178800XXXXX</p>
+          </div>
+        </a>
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.svg" alt="Tourly logo">
+        </a>
+
+        <div class="header-btn-group">
+          <button class="search-btn" aria-label="Search">
+            <ion-icon name="search"></ion-icon>
+          </button>
+          <button class="nav-open-btn" aria-label="Open Menu" data-nav-open-btn>
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="header-bottom">
+      <div class="container">
+
+        <ul class="social-list">
+          <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-youtube"></ion-icon></a></li>
+        </ul>
+
+        <nav class="navbar" data-navbar>
+          <div class="navbar-top">
+            <a href="#" class="logo">
+              <img src="./assets/images/logo-blue.svg" alt="Tourly logo">
+            </a>
+            <button class="nav-close-btn" aria-label="Close Menu" data-nav-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+          </div>
+          <ul class="navbar-list">
+            <li><a href="./index.html" class="navbar-link" data-nav-link>home</a></li>
+            <li><a href="./aboutus.html" class="navbar-link" data-nav-link>about us</a></li>
+            <li><a href="./destination.html" class="navbar-link" data-nav-link>destination</a></li>
+            <li><a href="./packages.html" class="navbar-link" data-nav-link>packages</a></li>
+            <li><a href="./blog.html" class="navbar-link" data-nav-link>blog</a></li>
+            <li><a href="./contactus.html" class="navbar-link" data-nav-link>contact us</a></li>
+          </ul>
+        </nav>
+        
+        <div class="header-action-btns" style="display: flex; align-items: center; gap: 10px;">
+          <a href="./login.html" class="btn btn-secondary">Login</a>
+          <a href="./booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+    <article>
+
+      <section class="about-hero">
+        <div class="container">
+          <h1 class="h1 hero-title">Exploring India, One Journey at a Time</h1>
+          <p class="hero-text">From majestic mountains to serene beaches, we craft experiences that let you see India like never before.</p>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <div class="container">
+          <div class="about-content">
+            <p class="section-subtitle">About Tourly</p>
+            <h2 class="h2 section-title">Who We Are</h2>
+            <p class="section-text">
+              Tourly.in is a passionate travel agency dedicated to helping you explore the beauty, culture, and heritage of India. From the majestic Himalayas to the sun-kissed beaches of Goa, we curate experiences that create lasting memories.
+            </p>
+            <p class="section-text">
+              Our mission is to make travel accessible, enjoyable, and inspiring for everyone. We believe in sustainable tourism, authentic local experiences, and personalized journeys tailored to your interests.
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="./assets/imagesdesti/diverse-landscapes.jpg" alt="A collage of diverse Indian landscapes">
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+
+    <div class="footer-top">
+      <div class="container">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" alt="Tourly logo">
+          </a>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="contact-title">Contact Us</h4>
+          <p class="contact-text">
+            Feel free to contact and reach us !!
+          </p>
+          <ul>
+            <li class="contact-item">
+              <ion-icon name="call-outline"></ion-icon>
+              <a href="tel:+01123456790" class="contact-link">+9178800XXXXX</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="mail-outline"></ion-icon>
+              <a href="mailto:info.tourly.com" class="contact-link">info.tourly.com</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="location-outline"></ion-icon>
+              <address>New Delhi, India</address>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-form">
+          <p class="form-text">
+            Subscribe our newsletter for more update & news !!
+          </p>
+          <form action="" class="form-wrapper">
+            <input type="email" name="email" class="input-field" placeholder="Enter Your Email" required>
+            <button type="submit" class="btn btn-secondary">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">
+          &copy; 2025 <a href="index.html">Tourly.in</a>. All rights reserved
+        </p>
+        <ul class="footer-bottom-list">
+          <li><a href="#" class="footer-bottom-link">Privacy Policy</a></li>
+          <li><a href="#" class="footer-bottom-link">Term & Condition</a></li>
+          <li><a href="#" class="footer-bottom-link">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </footer>
+
+  <a href="#top" class="go-top" data-go-top>
+    <ion-icon name="chevron-up-outline"></ion-icon>
+  </a>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
